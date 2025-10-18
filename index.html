@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Principal Dashboard - Edify</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="principal.css">
+<script src="principal.js" defer></script>
+
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="dashboard-header">
+    <div class="header-left">
+      <div class="logo">
+        <img src="https://content3.jdmagicbox.com/v2/comp/secunderabad/j9/040pxx40.xx40.151229153028.v1j9/catalogue/mdn-edify-education-pvt-ltd-ranigunj-secunderabad-secunderabad-schools-mcexzmr2vr.jpg" alt="Logo">
+      </div>
+    </div>
+
+    <nav class="navigation">
+      <a href="#" class="nav-item active">Dashboard</a>
+      <a href="#" class="nav-item">Edi Pedia</a>
+      <a href="#" class="nav-item">Edi KB</a>
+      <a href="#" class="nav-item">Edi QB</a>
+      <a href="#" class="nav-item">Edi Design</a>
+      <a href="#" class="nav-item">Edi Job</a>
+      <a href="#" class="nav-item">ESM</a>
+      <a href="#" class="nav-item">Services</a>
+    </nav>
+
+    <div class="header-right">
+      <div class="user-profile" id="userProfile">
+        <span class="hi-text">Hi, <strong>Aarthika</strong></span>
+        <div class="profile-icon">
+          <i class="fas fa-user-circle"></i>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Profile Details Popup (Hidden by default) -->
+  <div class="profile-popup" id="profilePopup">
+    <div class="popup-content">
+      <div class="popup-header">
+        <h3>Employee Details</h3>
+        <span class="close-popup" id="closePopup">&times;</span>
+      </div>
+      <div class="popup-body">
+        <div class="profile-info">
+          <div class="info-section">
+            <h4>Personal Information</h4>
+            <div class="info-grid">
+              <div class="info-item">
+                <span class="info-label">Name</span>
+                <span class="info-value">Aarthika</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Designation</span>
+                <span class="info-value">Web Developer</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Employee ID</span>
+                <span class="info-value">1882</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Email</span>
+                <span class="info-value">aarthika@example.com</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Blood Group</span>
+                <span class="info-value">B+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Section: Slider + Profile in single line -->
+  <div class="top-section">
+    <!-- Slider Container (70% width) -->
+    <div class="slider-container">
+      <div class="slides">
+        <img src="https://picsum.photos/id/1018/1000/400" alt="slide1">
+        <img src="https://picsum.photos/id/1015/1000/400" alt="slide2">
+        <img src="https://picsum.photos/id/1019/1000/400" alt="slide3">
+      </div>
+      <div class="dots">
+        <span class="dot active" onclick="moveToSlide(0)"></span>
+        <span class="dot" onclick="moveToSlide(1)"></span>
+        <span class="dot" onclick="moveToSlide(2)"></span>
+      </div>
+    </div>
+
+    <!-- Profile Card (30% width) -->
+    <div class="profile-card">
+      <div class="profile-header">
+        <h3>Employee Profile</h3>
+      </div>
+      <div class="profile-details">
+        <div class="detail-item">
+          <span class="detail-label">Name:</span>
+          <span class="detail-value">Aarthika</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Designation:</span>
+          <span class="detail-value">Web Developer</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Employee ID:</span>
+          <span class="detail-value">1882</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Email:</span>
+          <span class="detail-value">aarthika@example.com</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Blood Group:</span>
+          <span class="detail-value">B+</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Middle Row: Latest Uploads + Analytics -->
+   <div class="card-header">
+      <h2 class="card-title">Latest Uploads (KB, QB, EdiPedia, Edi Design) </h2>
+  </div>
+  
+  <nav class="navigation-1">
+      <a href="#" class="nav-item-1">Edi KB</a>
+       <a href="#" class="nav-item-1">Edi QB</a>
+      <a href="#" class="nav-item-1">Edi Pedia</a>
+      <a href="#" class="nav-item-1">Edi Design</a>
+    </nav>
+
+  <div class="bottom-row">
+    <div class="card">
+          <table class="uploads-table">
+            <thead>
+              <tr>
+                <th>S.No</th>
+                <th>File Name</th>
+                <th>Upload Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Mathematics_Curriculum.pdf</td>
+                <td>2024-01-15</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Science_Resources.zip</td>
+                <td>2024-01-14</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>History_Encyclopedia.edi</td>
+                <td>2024-01-13</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Lab_Equipment.cargo</td>
+                <td>2024-01-12</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+    
+    <div class="data-card">
+      <h3>User Analytics</h3>
+      <canvas id="userChart"></canvas>
+    </div>
+  </div>
+
+
+  <!--- Announcements Row----->
+  
+  <h3 class="announcements-heading">Announcements</h3>
+  <div class = "last-row">
+   <div class="announcements">
+      <div class="announcement-box">
+      <div class= "announcement-content ">
+        <table class="uploads-table">
+            <tbody>
+              <tr>
+                <td>
+                    <h5>EdiMUN 2023</h5>
+                    <p> Introduction of maiden EdiMUN conference for all Edify Schools at Hyderabad.</p>
+                    <h6> Aug 7, 2023</h6>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                    <h5>EdiMUN 2023</h5>
+                    <p> Introduction of maiden EdiMUN conference for all Edify Schools at Hyderabad.</p>
+                    <h6> Aug 7, 2023</h6>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                    <h5>EdiMUN 2023</h5>
+                    <p> Introduction of maiden EdiMUN conference for all Edify Schools at Hyderabad.</p>
+                    <h6> Aug 7, 2023</h6>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+      </div>
+      </div>
+    </div>
+
+     <div class = "stats-card">
+          <h3>Usage Stats</h3>
+          <ul>
+            <li>Edi KB: <span>25</span></li>
+            <li>Edi QB : <span>30</span></li>
+            <li>Edi Job : <span>20</span></li>
+            <li>Edi Design : <span>25</span></li>
+          </ul>
+       </div>
+</div>
+        
+       
+</body>
+</html>
